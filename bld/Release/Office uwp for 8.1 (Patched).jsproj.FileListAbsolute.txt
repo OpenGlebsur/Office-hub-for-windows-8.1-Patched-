@@ -1,0 +1,15 @@
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bin\Release\resources.pri
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bin\Release\AppxManifest.xml
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bin\Release\Office uwp for 8.1 (Patched).build.appxrecipe
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\priconfig.xml
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\priconfig.xml.intermediate
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\layout.resfiles
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\layout.resfiles.intermediate
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\resources.resfiles
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\resources.resfiles.intermediate
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\pri.resfiles
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\pri.resfiles.intermediate
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\qualifiers.txt
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\qualifiers.txt.intermediate
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\MultipleQualifiersPerDimensionFound.txt
+C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 (Patched)\bld\Release\ProjectArchitectures.txt

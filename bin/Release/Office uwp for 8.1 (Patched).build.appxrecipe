@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Machine>REOP3NS-PC</Machine>
+    <WindowsUser>ReOp3n</WindowsUser>
+    <TargetPlatformIdentifier>Windows</TargetPlatformIdentifier>
+    <TargetOsVersion>6.3</TargetOsVersion>
+    <TargetOsDescription>Windows 8.1</TargetOsDescription>
+    <SolutionConfiguration>Release|AnyCPU</SolutionConfiguration>
+    <PackageArchitecture>neutral</PackageArchitecture>
+    <PackageIdentityName>a6e328f0-eec2-4ec8-8e77-399b75a54c57</PackageIdentityName>
+    <PackageIdentityPublisher>CN=ReOp3n</PackageIdentityPublisher>
+    <IntermediateOutputPath>C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\bld\Release\</IntermediateOutputPath>
+    <RemoteDeploymentType></RemoteDeploymentType>
+    <PackageRegistrationPath></PackageRegistrationPath>
+    <RemoveNonLayoutFiles>true</RemoveNonLayoutFiles>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppXManifest Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\bin\Release\AppxManifest.xml">
+      <PackagePath>AppxManifest.xml</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppXManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\default.html">
+      <PackagePath>default.html</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\msapp-error.html">
+      <PackagePath>msapp-error.html</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\hub.js">
+      <PackagePath>hub.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\js\default.js">
+      <PackagePath>js\default.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\msapp-error.js">
+      <PackagePath>msapp-error.js</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\AppExcel32x32.png">
+      <PackagePath>images\AppExcel32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\AppPowerPoint32x32.png">
+      <PackagePath>images\AppPowerPoint32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\AppWord32x32.png">
+      <PackagePath>images\AppWord32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\FileExcel32x32.png">
+      <PackagePath>images\FileExcel32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\FileForms32x32.png">
+      <PackagePath>images\FileForms32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\FileOneNote32x32.png">
+      <PackagePath>images\FileOneNote32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\FilePdf32x32.png">
+      <PackagePath>images\FilePdf32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\FilePowerPoint32x32.png">
+      <PackagePath>images\FilePowerPoint32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\FileSway32x32.png">
+      <PackagePath>images\FileSway32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\FileText32x32.png">
+      <PackagePath>images\FileText32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\FileVisio32x32.png">
+      <PackagePath>images\FileVisio32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\FileWord32x32.png">
+      <PackagePath>images\FileWord32x32.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\illustration-UploadToOD.png">
+      <PackagePath>images\illustration-UploadToOD.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\LockScreenLogo.scale-200.png">
+      <PackagePath>images\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\logo.scale-100.png">
+      <PackagePath>images\logo.scale-100.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\NoConnection.scale-200.png">
+      <PackagePath>images\NoConnection.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\smalllogo.scale-100.png">
+      <PackagePath>images\smalllogo.scale-100.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\splashscreen.scale-100.png">
+      <PackagePath>images\splashscreen.scale-100.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\splashscreen.scale-200.png">
+      <PackagePath>images\splashscreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\splashscreen.scale-200_altform-colorful_theme-dark.png">
+      <PackagePath>images\splashscreen.scale-200_altform-colorful_theme-dark.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\splashscreen.scale-200_altform-colorful_theme-light.png">
+      <PackagePath>images\splashscreen.scale-200_altform-colorful_theme-light.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\Square150x150Logo.scale-200.png">
+      <PackagePath>images\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\Square310x310Logo.scale-200.png">
+      <PackagePath>images\Square310x310Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\Square44x44Logo.scale-200.png">
+      <PackagePath>images\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\Square44x44Logo.targetsize-48_altform-unplated.png">
+      <PackagePath>images\Square44x44Logo.targetsize-48_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\Square71x71Logo.scale-200.png">
+      <PackagePath>images\Square71x71Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\storelogo.scale-100.png">
+      <PackagePath>images\storelogo.scale-100.png</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\storelogo.scale-200.png">
+      <PackagePath>images\storelogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\Wide310x150Logo.scale-200.png">
+      <PackagePath>images\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\images\illustration-UploadToOD.svg">
+      <PackagePath>images\illustration-UploadToOD.svg</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\css\default.css">
+      <PackagePath>css\default.css</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\msapp-error.css">
+      <PackagePath>msapp-error.css</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\ReOp3n\Desktop\ВАЖНО\ВАЖНО\Проекты\Проекты\WinStore\WinStore\Office uwp for 8.1 %28Patched%29\bin\Release\resources.pri">
+      <PackagePath>resources.pri</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppxPackagedFile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResolvedSDKReference Include="C:\Program Files %28x86%29\Microsoft SDKs\Windows\v8.1\ExtensionSDKs\Microsoft.WinJS.2.0\1.0\">
+      <Name>Microsoft.WinJS.2.0</Name>
+      <Version>1.0.9600.17018</Version>
+      <Architecture>Neutral</Architecture>
+      <FrameworkIdentity>Name=Microsoft.WinJS.2.0, MinVersion=1.0.9600.17018</FrameworkIdentity>
+      <AppxLocation>C:\Program Files %28x86%29\Microsoft SDKs\Windows\v8.1\ExtensionSDKs\Microsoft.WinJS.2.0\1.0\Microsoft.WinJS.2.0.appx</AppxLocation>
+      <MoreInfo>http://go.microsoft.com/fwlink/%3fLinkId=260891</MoreInfo>
+    </ResolvedSDKReference>
+  </ItemGroup>
+</Project>
